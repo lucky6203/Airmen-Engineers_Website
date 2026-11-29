@@ -78,11 +78,6 @@ export default function ProductDetailClient({
                   className="w-full h-full object-contain transition-transform duration-500 group-hover:scale-105 drop-shadow-md select-none"
                   loading="eager"
                 />
-
-                {/* Brand watermark badge */}
-                <div className="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/90 backdrop-blur-md border border-gray-200 text-[11px] font-extrabold uppercase tracking-wider text-navy shadow-sm">
-                  {product.brand?.name}
-                </div>
               </div>
 
               {/* Thumbnails list */}

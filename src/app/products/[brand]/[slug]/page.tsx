@@ -2,6 +2,9 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { PRODUCTS } from '@/data/products';
 import ProductDetailClient from '@/components/products/ProductDetailClient';
+import KaeserCompactClient from '@/components/products/KaeserCompactClient';
+import KaeserMidSizedClient from '@/components/products/KaeserMidSizedClient';
+import KaeserLargeClient from '@/components/products/KaeserLargeClient';
 
 interface Props {
   params: Promise<{
@@ -48,6 +51,19 @@ export default async function ProductDetailPage({ params }: Props) {
 
   if (!product || product.brand?.id === 'aim' || product.brand?.slug === 'aim') {
     notFound();
+  }
+
+  // Dedicated Rich Pages matching Kaeser official site
+  if (slug === 'kaeser-compact-compressors' || slug === 'compact-rotary-screw-compressors-up-to-22-kw') {
+    return <KaeserCompactClient />;
+  }
+
+  if (slug === 'kaeser-mid-compressors' || slug === 'mid-sized-rotary-screw-compressors-from-18-to-110-kw') {
+    return <KaeserMidSizedClient />;
+  }
+
+  if (slug === 'kaeser-large-compressors' || slug === 'large-rotary-screw-compressors-from-75-to-515-kw') {
+    return <KaeserLargeClient />;
   }
 
   // Related products from the same category or brand (excluding AIM)

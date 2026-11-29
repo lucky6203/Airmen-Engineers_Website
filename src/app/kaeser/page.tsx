@@ -9,8 +9,8 @@ import KaeserClient from '@/components/products/KaeserClient';
 import { getProductsByBrand, BRANDS } from '@/data/products';
 
 export const metadata: Metadata = {
-  title: 'Kaeser Compressors — DSD Series Rotary Screw Compressors | Airmen Engineers',
-  description: 'Explore the German-engineered Kaeser DSD Series rotary screw air compressors (75 - 132 kW). Featuring world-renowned SIGMA PROFILE rotors, 1:1 direct drive, IE4 motors, SFC variable speed, integrated dryers, and up to 96% heat recovery.',
+  title: 'Kaeser Rotary Screw Compressors — 2.2 to 515 kW | Airmen Engineers',
+  description: 'Explore the complete range of German-engineered Kaeser rotary screw compressors from 2.2 to 515 kW. Compact (SX, SM, SK, ASK), Mid-sized (ASD, BSD, CSD, CSDX), and Large (DSD, ESD, FSD, HSD) series with SIGMA PROFILE, IE4/IE5 motors, and up to 96% heat recovery.',
 };
 
 export default function KaeserPage() {

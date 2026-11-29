@@ -674,7 +674,7 @@ export default function AboutPage() {
                     <div className="p-3.5 rounded-xl bg-slate-50 border border-gray-100 flex items-start gap-3">
                       <Cog className="w-5 h-5 text-amber-500 flex-shrink-0 mt-0.5" />
                       <div>
-                        <h5 className="font-bold text-xs text-navy uppercase tracking-wider">Precision Gears</h5>
+                        <h5 className="font-bold text-xs text-navy uppercase tracking-wider">Gear blanks</h5>
                         <p className="text-xs text-slate-500 mt-0.5">High-accuracy machined gear sets for demanding industrial loads.</p>
                       </div>
                     </div>
@@ -682,7 +682,7 @@ export default function AboutPage() {
                     <div className="p-3.5 rounded-xl bg-slate-50 border border-gray-100 flex items-start gap-3">
                       <Wrench className="w-5 h-5 text-amber-500 flex-shrink-0 mt-0.5" />
                       <div>
-                        <h5 className="font-bold text-xs text-navy uppercase tracking-wider">Critical Spare Parts</h5>
+                        <h5 className="font-bold text-xs text-navy uppercase tracking-wider">Shafts </h5>
                         <p className="text-xs text-slate-500 mt-0.5">Immediate availability with tighter tolerances and rigorous QC.</p>
                       </div>
                     </div>
@@ -813,42 +813,25 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             <div className="bg-slate-50 border border-gray-200 rounded-2xl p-5 text-center sm:text-left flex flex-col items-center sm:items-start">
               <h4 className="text-base font-bold text-navy mb-1">{CONTACT_INFO.registeredOffice.label}</h4>
-              <p className="text-xs text-slate-600 leading-relaxed mb-3">{CONTACT_INFO.registeredOffice.address}</p>
-              <div className="text-xs font-mono text-slate-700 font-semibold flex flex-wrap gap-1.5">
-                <a href="tel:+919212303791" className="hover:text-gold transition-colors">+91-9212303791</a>
-                <span>/</span>
-                <a href="tel:+918588855726" className="hover:text-gold transition-colors">+91-8588855726</a>
-              </div>
+
             </div>
 
             <div className="bg-slate-50 border border-gray-200 rounded-2xl p-5 text-center sm:text-left flex flex-col items-center sm:items-start">
               <h4 className="text-base font-bold text-navy mb-1">{CONTACT_INFO.headOffice.label}</h4>
               <p className="text-xs text-slate-600 leading-relaxed mb-3">{CONTACT_INFO.headOffice.address}</p>
-              <div className="text-xs font-mono text-slate-700 font-semibold flex flex-wrap gap-1.5">
-                <a href="tel:+919212303791" className="hover:text-gold transition-colors">+91-9212303791</a>
-                <span>/</span>
-                <a href="tel:+918588855726" className="hover:text-gold transition-colors">+91-8588855726</a>
-              </div>
+
             </div>
 
             <div className="bg-slate-50 border border-gray-200 rounded-2xl p-5 text-center sm:text-left flex flex-col items-center sm:items-start">
               <h4 className="text-base font-bold text-navy mb-1">{CONTACT_INFO.branch?.label || 'Branch Office'}</h4>
               <p className="text-xs text-slate-600 leading-relaxed mb-3">Servicing Dharuhera, Manesar, Bawal, Neemrana &amp; Bhiwadi industrial belts.</p>
-              <div className="text-xs font-mono text-slate-700 font-semibold flex flex-wrap gap-1.5">
-                <a href="tel:+919212303793" className="hover:text-gold transition-colors">+91-9212303793</a>
-                <span>/</span>
-                <a href="tel:+919212303795" className="hover:text-gold transition-colors">+91-9212303795</a>
-              </div>
+
             </div>
 
             <div className="bg-slate-50 border border-gray-200 rounded-2xl p-5 text-center sm:text-left flex flex-col items-center sm:items-start">
               <h4 className="text-base font-bold text-navy mb-1">Gajraula Plant (U.P.)</h4>
               <p className="text-xs text-slate-600 leading-relaxed mb-3">In-house manufacturing facility producing precision gears and critical spare parts.</p>
-              <div className="text-xs font-mono text-slate-700 font-semibold flex flex-wrap gap-1.5">
-                <a href="tel:+919212303791" className="hover:text-gold transition-colors">+91-9212303791</a>
-                <span>/</span>
-                <a href="mailto:sales@airmen.in" className="hover:text-gold transition-colors">sales@airmen.in</a>
-              </div>
+
             </div>
           </div>
         </Container>

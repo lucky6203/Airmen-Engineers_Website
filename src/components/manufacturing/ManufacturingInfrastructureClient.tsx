@@ -701,7 +701,7 @@ export default function ManufacturingInfrastructureClient() {
 
               {/* Sub-headline */}
               <p className="text-base sm:text-lg text-slate-700 font-medium leading-relaxed">
-                Backed by <strong>more than 30 years of engineering heritage</strong>, Airmen Engineers operates this state-of-the-art heavy manufacturing facility at <strong>Gajraula (Amroha, U.P.), India</strong>.
+                 Airmen Engineers operates this state-of-the-art heavy manufacturing facility at <strong>Gajraula (Amroha, U.P.), India</strong>.
               </p>
 
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
